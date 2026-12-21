@@ -80,6 +80,100 @@ def check_file(game_id: str, rel: str, stem: str, suffix: str) -> None:
         raise PublishError(f"{game_id}: {rel} 的 hash 与内容不符（应为 {stem}.{actual}{suffix}）")
 
 
+DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+NOTICE_LEVELS = ("info", "important", "critical")
+BUTTON_ACTIONS = ("link", "browse", "update", "dismiss", "snooze", "copy")
+BUTTON_STYLES = ("primary", "tonal", "text")
+
+
+def _is_int(value: object) -> bool:
+    return isinstance(value, int) and not isinstance(value, bool)
+
+
+def _check_date(where: str, value: object) -> None:
+    if value is None:
+        return
+    if not isinstance(value, str) or not DATE_RE.match(value):
+        raise PublishError(f"{where} 必须是 YYYY-MM-DD 日期")
+
+
+def validate_app(app: object) -> None:
+    """应用更新信息（手机端检查更新用）。整段可选，缺省表示暂无更新说明。"""
+    if app is None:
+        return
+    if not isinstance(app, dict):
+        raise PublishError("app 必须是对象")
+    if not str(app.get("package") or "").strip():
+        raise PublishError("app.package 不能为空")
+    if not str(app.get("versionName") or "").strip():
+        raise PublishError("app.versionName 不能为空")
+    if not _is_int(app.get("versionCode")) or app["versionCode"] <= 0:
+        raise PublishError("app.versionCode 必须是正整数")
+    min_code = app.get("minSupportedVersionCode")
+    if min_code is not None and (not _is_int(min_code) or min_code < 0):
+        raise PublishError("app.minSupportedVersionCode 必须是非负整数")
+    if app.get("force") is not None and not isinstance(app.get("force"), bool):
+        raise PublishError("app.force 必须是布尔值")
+    if not str(app.get("url") or "").startswith(("http://", "https://")):
+        raise PublishError("app.url 必须是 http(s) 网盘外链")
+    if app.get("notes") is not None and not isinstance(app.get("notes"), str):
+        raise PublishError("app.notes 必须是 markdown 字符串")
+    _check_date("app.publishedAt", app.get("publishedAt"))
+
+
+def validate_notices(notices: object) -> None:
+    """公告列表（手机端公告中心与启动弹窗用）。每条的 buttons 决定弹窗按钮。"""
+    if notices is None:
+        return
+    if not isinstance(notices, list):
+        raise PublishError("notices 必须是数组")
+    seen: set[str] = set()
+    for idx, notice in enumerate(notices):
+        where = f"notices[{idx}]"
+        if not isinstance(notice, dict):
+            raise PublishError(f"{where} 必须是对象")
+        nid = notice.get("id")
+        if not isinstance(nid, str) or not ID_RE.match(nid):
+            raise PublishError(f"{where}.id 不合法：{nid!r}")
+        if nid in seen:
+            raise PublishError(f"重复的公告 id：{nid}")
+        seen.add(nid)
+        if not str(notice.get("title") or "").strip():
+            raise PublishError(f"{nid}: title 不能为空")
+        body = notice.get("body")
+        if not isinstance(body, str) or not body.strip():
+            raise PublishError(f"{nid}: body（markdown）不能为空")
+        _check_date(f"{nid}: publishedAt", notice.get("publishedAt"))
+        level = notice.get("level", "info")
+        if level not in NOTICE_LEVELS:
+            raise PublishError(f"{nid}: level 必须是 {'/'.join(NOTICE_LEVELS)}")
+        if notice.get("pinned") is not None and not isinstance(notice.get("pinned"), bool):
+            raise PublishError(f"{nid}: pinned 必须是布尔值")
+        for key in ("minVersionCode", "maxVersionCode"):
+            val = notice.get(key)
+            if val is not None and (not _is_int(val) or val < 0):
+                raise PublishError(f"{nid}: {key} 必须是非负整数")
+        buttons = notice.get("buttons", [])
+        if not isinstance(buttons, list):
+            raise PublishError(f"{nid}: buttons 必须是数组")
+        if len(buttons) > 4:
+            raise PublishError(f"{nid}: buttons 最多 4 个（弹窗放不下）")
+        for bidx, button in enumerate(buttons):
+            bwhere = f"{nid}.buttons[{bidx}]"
+            if not isinstance(button, dict):
+                raise PublishError(f"{bwhere} 必须是对象")
+            if not str(button.get("label") or "").strip():
+                raise PublishError(f"{bwhere}.label 不能为空")
+            action = button.get("action")
+            if action not in BUTTON_ACTIONS:
+                raise PublishError(f"{bwhere}.action 必须是 {'/'.join(BUTTON_ACTIONS)}")
+            if action == "link" and not str(button.get("url") or "").startswith(("http://", "https://")):
+                raise PublishError(f"{bwhere}: action=link 时必须提供 http(s) url")
+            style = button.get("style", "text")
+            if style not in BUTTON_STYLES:
+                raise PublishError(f"{bwhere}.style 必须是 {'/'.join(BUTTON_STYLES)}")
+
+
 def validate(catalog: dict) -> None:
     if not isinstance(catalog, dict):
         raise PublishError("清单根节点必须是对象")
@@ -87,6 +181,8 @@ def validate(catalog: dict) -> None:
         raise PublishError(f"schema 必须为 2（当前 {catalog.get('schema')!r}）")
     if not isinstance(catalog.get("games"), list):
         raise PublishError("games 必须是数组")
+    validate_app(catalog.get("app"))
+    validate_notices(catalog.get("notices"))
     seen: set[str] = set()
     for idx, game in enumerate(catalog["games"]):
         where = f"games[{idx}]"

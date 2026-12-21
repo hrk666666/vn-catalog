@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "senren-banka",
+  "title": "千恋＊万花",
+  "subtitle": "千恋＊万花 / Senren＊Banka",
+  "developer": "YUZUSOFT",
+  "year": 2016,
+  "tags": [
+    "恋爱",
+    "和风",
+    "ADV"
+  ],
+  "description": "在远离都市的穗织小镇，高中生有地将臣意外拔出神刀「丛雨丸」，被卷入与建实神社巫女朝武芳乃的婚约。以和风温泉小镇为舞台，围绕六位少女展开的恋爱 ADV。",
+  "characters": [
+    "朝武芳乃",
+    "常陆茉子",
+    "丛雨",
+    "蕾娜",
+    "小春",
+    "芦花"
+  ],
+  "engine": "vn-1.1",
+  "minEngine": "26.6.1",
+  "version": "1.3.8",
+  "versionCode": 12,
+  "stats": {
+    "scenarios": 112,
+    "files": 922,
+    "sizeBytes": 17405727
+  },
+  "license": "非官方移植，仅供学习交流；作品版权归原作者所有",
+  "source": "内容来自 qlwh-mibandported，引擎来自 Sanoba-Witch-MiBand-10（hrk666666 移植）",
+  "coverSource": "Steam 商店 library capsule 600x900（app 1144400）",
+  "updated": "2026-12-22"
+}

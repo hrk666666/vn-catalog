@@ -70,6 +70,66 @@ scripts/publish.py          发布脚本（校验 → 生成 → 提交 → purg
 | `package.keyId` | 与 `gameId` 一起派生包口令（`BLAKE3 derive_key`），不写明文口令 |
 | `package.size` / `blake3` | 校验 `.vpkg` 完整性；`fileCount` 供导入前估算 |
 
+### app（可选）：应用更新
+
+手机端「检查更新」读取的对象；`url` 同样是网盘外链（App 只跳浏览器下载 APK）。
+
+```json
+"app": {
+  "package": "com.hrk.vn.band",
+  "versionName": "1.1.0",
+  "versionCode": 2,
+  "minSupportedVersionCode": 1,
+  "url": "https://pan.quark.cn/s/xxxx",
+  "publishedAt": "2026-12-20",
+  "notes": "## 更新内容\n\n- Markdown 更新日志"
+}
+```
+
+| 字段 | 含义 |
+|---|---|
+| `versionCode` | 与 App 内置版本比较，大于当前版本才提示更新 |
+| `minSupportedVersionCode` | 低于该值的客户端强制更新（`0` 表示不设下限） |
+| `force` | 可选布尔；`true` 时不论版本下限都强制更新 |
+| `notes` | Markdown 更新日志，客户端直接渲染 |
+| `url` | 新版本 APK 的网盘外链 |
+
+### notices（可选）：公告
+
+公告正文是 Markdown；按钮完全由清单自定义（最多 4 个），客户端只解释 `action` 语义。
+
+```json
+"notices": [
+  {
+    "id": "launch-1.0.0",
+    "title": "1.0.0 发布",
+    "body": "## 标题\n\n支持 **Markdown**、[链接](https://example.com)、列表：\n\n- 列表项",
+    "publishedAt": "2026-12-20",
+    "level": "important",
+    "pinned": true,
+    "buttons": [
+      { "label": "浏览游戏库", "action": "browse", "style": "primary" },
+      { "label": "检查更新", "action": "update", "style": "tonal" },
+      { "label": "我知道了", "action": "dismiss", "style": "text" }
+    ]
+  }
+]
+```
+
+| 字段 | 含义 |
+|---|---|
+| `id` | 公告唯一 id（客户端按它记已读） |
+| `body` | Markdown 正文 |
+| `level` | `info` / `important` / `critical`，决定强调色 |
+| `pinned` | 置顶（排序优先） |
+| `minVersionCode` / `maxVersionCode` | 可选，仅对指定版本区间的客户端可见 |
+| `buttons[].action` | `link`（开外链，需 `url`）/ `browse`（切到浏览页）/ `update`（进更新页）/ `dismiss`（关闭并已读）/ `snooze`（24h 后再提醒）/ `copy`（复制 `url` 文本） |
+| `buttons[].style` | `primary` / `tonal` / `text`，按钮强调层级 |
+
+客户端行为：启动时强制更新优先（拦在门口），其次弹一条未读公告，最后弹非强制更新；
+已读/稍后提醒/忽略版本状态保存在手机本地，不写回仓库。`tools/legacy/app_release.json`
+是这两段的编辑源，`tools/legacy/catalog.py` 会把它合并进 `source/catalog.json`。
+
 ## 发布
 
 ```bash

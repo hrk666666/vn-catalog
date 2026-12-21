@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "id": "galgod-band",
+  "title": "想成为Galgame领域大神！！！",
+  "subtitle": "想成为Galgame领域大神！！！",
+  "developer": "诺提拉观察所（Noctella Observatory）",
+  "year": 2026,
+  "tags": [
+    "国产",
+    "同人",
+    "校园",
+    "恋爱",
+    "搞笑"
+  ],
+  "description": "在一个以 Galgame 决定国运的世界里，普通少年陈舟赌上全部 XP 与尊严，为通过「天选试」、成为「Galgame 领域大神」而奋斗。约 13 万字、多结局的国产免费同人视觉小说。",
+  "characters": [
+    "陈舟",
+    "林曦",
+    "江晚晴",
+    "小涟"
+  ],
+  "engine": "vn-1.1",
+  "minEngine": "26.6.1",
+  "version": "1.1.4",
+  "versionCode": 6,
+  "stats": {
+    "scenarios": 29,
+    "files": 157,
+    "sizeBytes": 4685955
+  },
+  "license": "非官方移植，仅供学习交流；作品版权归原作者所有",
+  "source": "内容来自 mcpotato1123/galgod-band（hrk666666 移植）",
+  "coverSource": "Steam 商店 library capsule 600x900（app 4262610）",
+  "updated": "2026-12-22"
+}

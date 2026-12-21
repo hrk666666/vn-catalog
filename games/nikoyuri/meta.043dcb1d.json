@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "nikoyuri",
+  "title": "男娘恋爱物语",
+  "subtitle": "男娘恋爱物语 / NianNiang Love Story",
+  "developer": "磷光工作室",
+  "year": 2025,
+  "tags": [
+    "国产",
+    "同人",
+    "校园",
+    "恋爱"
+  ],
+  "description": "大一新生李飞开学第一天在体育场偶遇「绝世美人」，回寝室才发现这位美人是自己的室友——香香软软的小男娘。短篇校园恋爱喜剧 ADV。",
+  "characters": [
+    "李飞",
+    "小美"
+  ],
+  "engine": "vn-1.1",
+  "minEngine": "26.6.1",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "stats": {
+    "scenarios": 13,
+    "files": 75,
+    "sizeBytes": 1135790
+  },
+  "license": "非官方移植，仅供学习交流；作品版权归原作者所有",
+  "source": "内容来自 hrk666666/NianNiang-MiBand-10（Ren'Py 移植）",
+  "coverSource": "Steam 商店 library capsule 600x900（app 3715730）",
+  "updated": "2026-12-22"
+}
