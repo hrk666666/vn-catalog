@@ -59,6 +59,52 @@
   ],
   "games": [
     {
+      "id": "atsundere",
+      "title": "傲娇圣诞颂",
+      "tags": [
+        "圣诞",
+        "傲娇",
+        "喜剧",
+        "英文",
+        "治愈"
+      ],
+      "cover": "games/atsundere/cover.7826603b.webp",
+      "metaUrl": "games/atsundere/meta.cfc2ba44.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/PLACEHOLDER-atsundere",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 154260,
+        "blake3": "184668d141fb09da74e43fc95a9310c41620b9552f57c6cfde6ffa1b273ce67a",
+        "fileCount": 39,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      }
+    },
+    {
+      "id": "baitline",
+      "title": "诱饵热线",
+      "tags": [
+        "电话",
+        "幽默",
+        "轻松",
+        "英文",
+        "分支"
+      ],
+      "cover": "games/baitline/cover.2cdc0fad.webp",
+      "metaUrl": "games/baitline/meta.abf2ed40.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/PLACEHOLDER-baitline",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 72424,
+        "blake3": "265ef0ebdbc0c19804faa7683c79087d2f63b68e3d7d064630b4209489e62d8a",
+        "fileCount": 10,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      }
+    },
+    {
       "id": "galgod-band",
       "title": "想成为Galgame领域大神！！！",
       "tags": [
@@ -141,6 +187,29 @@
         "size": 7332949,
         "blake3": "04db0952dcbe67563156501125c5edb0ab5b74159801aa9578793d619a5bb331",
         "fileCount": 545,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      }
+    },
+    {
+      "id": "wuxian",
+      "title": "雾线",
+      "tags": [
+        "兽人",
+        "冒险",
+        "恋爱",
+        "中文原创",
+        "多结局"
+      ],
+      "cover": "games/wuxian/cover.f2ff8505.webp",
+      "metaUrl": "games/wuxian/meta.c7e8ad5d.json",
+      "latestVersion": "2.28.5",
+      "packageUrl": "https://pan.quark.cn/s/PLACEHOLDER-wuxian",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 411909,
+        "blake3": "9ec1b55e4872011a5411e3fc795b2f4c8993fad414f3602f8f63d42a5e076765",
+        "fileCount": 37,
         "encryption": "aes-256-zip-ae2",
         "keyId": "k01"
       }

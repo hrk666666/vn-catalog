@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "id": "wuxian",
+  "title": "雾线",
+  "subtitle": "雾线 · WuXian",
+  "developer": "SukaKanger",
+  "year": 2026,
+  "tags": [
+    "兽人",
+    "冒险",
+    "恋爱",
+    "中文原创",
+    "多结局"
+  ],
+  "description": "一支四人小队，二十七天，穿过一张地图上没有的雨林。共同线加三条感情线，28 章、8 个结局。基于 Ren'Py 原作转换，保留全部章节与选择分支。",
+  "characters": [
+    "蓝羽",
+    "白砚",
+    "青岩",
+    "老周",
+    "阿瑞",
+    "十七"
+  ],
+  "engine": "vn-1.1",
+  "minEngine": "26.6.1",
+  "version": "2.28.5",
+  "versionCode": 1,
+  "stats": {
+    "scenarios": 1,
+    "files": 37,
+    "sizeBytes": 671839
+  },
+  "license": "非官方移植，仅供学习交流；作品版权归原作者所有",
+  "source": "原创中文视觉小说，代码 MIT，剧情 CC BY 4.0，AI 图像随作品开放二创（注明来源）",
+  "coverSource": "原作 docs/screenshots/cover_630x500.png",
+  "updated": "2026-12-22"
+}
