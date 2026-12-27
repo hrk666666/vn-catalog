@@ -1,0 +1,219 @@
+{
+  "schema": 2,
+  "updated": "2026-12-28",
+  "app": {
+    "package": "com.hrk.vn.band",
+    "versionName": "26.12.28",
+    "versionCode": 261228,
+    "minSupportedVersionCode": 261228,
+    "url": "https://pan.quark.cn/s/b47d618e1428",
+    "publishedAt": "2026-12-28",
+    "notes": "## 目遇 26.12.28（Ocula）\n\n本次为破坏性更新，请所有要玩新游戏包的用户更新手机端。\n\n### 更新内容\n- 游戏包后缀统一为 `.zip`，包内正文仍为 AES-256 加密；为防止 DMCA，游戏包只通过夸克网盘分发、不放开源仓库。\n- 下载前弹窗提示：**不要解压压缩包，直接回「游戏库」导入会自动解密**；并说明网盘分发原因。\n- 点击下载改为直接唤起夸克网盘 / 夸克客户端，不再走浏览器网址跳转。\n- 游戏包与分发清单写入最低版本要求 `26.12.28 (261228)`，手机端在游戏库下载前与导入时双重校验，版本不够会提示更新。\n\n### 与旧版的兼容性（重要）\n- 本次更新与旧版**不兼容**：游戏包后缀已从 `.vpkg` 改为 `.zip`，并写入最低版本要求 `26.12.28`。\n- 旧版既识别不了新后缀、也过不了最低版本校验，**无法导入新包**。\n- **已安装的旧版配旧包仍可正常继续使用**；但要玩新包，请先更新手机端到 26.12.28。\n- 手环端 rpk 版本号已同步为 26.12.28。\n\n> 游戏包不随应用分发，全部由网盘外链提供，下载后不要解压。"
+  },
+  "notices": [
+    {
+      "id": "release-26.12.28",
+      "title": "目遇 26.12.28 更新（含兼容性说明）",
+      "level": "important",
+      "pinned": true,
+      "publishedAt": "2026-12-28",
+      "body": "## 目遇 26.12.28（Ocula）\n\n本次为破坏性更新，请所有要玩新游戏包的用户更新手机端。\n\n### 更新内容\n- 游戏包后缀统一为 `.zip`，包内正文仍为 AES-256 加密；为防止 DMCA，游戏包只通过夸克网盘分发、不放开源仓库。\n- 下载前弹窗提示：**不要解压压缩包，直接回「游戏库」导入会自动解密**；并说明网盘分发原因。\n- 点击下载改为直接唤起夸克网盘 / 夸克客户端，不再走浏览器网址跳转。\n- 游戏包与分发清单写入最低版本要求 `26.12.28 (261228)`，手机端在游戏库下载前与导入时双重校验，版本不够会提示更新。\n\n### 与旧版的兼容性（重要）\n- 本次更新与旧版**不兼容**：游戏包后缀已从 `.vpkg` 改为 `.zip`，并写入最低版本要求 `26.12.28`。\n- 旧版既识别不了新后缀、也过不了最低版本校验，**无法导入新包**。\n- **已安装的旧版配旧包仍可正常继续使用**；但要玩新包，请先更新手机端到 26.12.28。\n- 手环端 rpk 版本号已同步为 26.12.28。\n\n> 游戏包不随应用分发，全部由网盘外链提供，下载后不要解压。",
+      "buttons": [
+        {
+          "label": "检查更新",
+          "action": "update",
+          "style": "primary"
+        },
+        {
+          "label": "浏览游戏库",
+          "action": "browse",
+          "style": "tonal"
+        },
+        {
+          "label": "我知道了",
+          "action": "dismiss",
+          "style": "text"
+        }
+      ]
+    },
+    {
+      "id": "quickstart",
+      "title": "导入与传输指南",
+      "level": "info",
+      "publishedAt": "2026-12-20",
+      "body": "## 三步开始\n\n1. 在 **浏览** 页打开作品详情，点击「打开网盘下载」，确认提示后跳转夸克网盘拿到 `.zip` 游戏包\n2. **不要解压压缩包**，回到 **游戏库** 点击导入，选中刚下载的包，会自动解密并解包\n3. 手机与手环保持连接后进入 **传输** 页，开始同步\n\n### 为什么要走网盘\n\n为防止 DMCA，游戏包只通过夸克网盘分发、不放开源仓库；包内正文加密，不要手动解压。\n\n### 传输是怎么工作的\n\n- 每个文件拆成 `8 KB` 分片单独下发，手环逐片写盘\n- 断开后重连会从断点继续，不会重传已完成的文件\n- 传输期间请让手环保持亮屏、不要切到其他小程序\n\n### 常见问题\n\n- **找不到手环**：确认小米运动健康在后台运行，且手环已连接\n- **安装失败**：手环端 rpk 需与本应用同一签名（`com.hrk.vn.band`）\n- **提示需要更新手机端**：新游戏包要求 26.12.28 及以上，请先到「设置 → 关于 → 检查更新」更新",
+      "buttons": [
+        {
+          "label": "稍后提醒",
+          "action": "snooze",
+          "style": "text"
+        }
+      ]
+    }
+  ],
+  "games": [
+    {
+      "id": "atsundere",
+      "title": "傲娇圣诞颂",
+      "tags": [
+        "圣诞",
+        "傲娇",
+        "喜剧",
+        "英文",
+        "治愈"
+      ],
+      "cover": "games/atsundere/cover.7826603b.webp",
+      "metaUrl": "games/atsundere/meta.cf23dccf.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/c5b9fff3a877",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 976989,
+        "blake3": "76e1f41640608b3f74aa8b2cdf6e2141770a29d6bd16b200a3e2984190750555",
+        "fileCount": 39,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261228
+    },
+    {
+      "id": "baitline",
+      "title": "诱饵热线",
+      "tags": [
+        "电话",
+        "幽默",
+        "轻松",
+        "英文",
+        "分支"
+      ],
+      "cover": "games/baitline/cover.2cdc0fad.webp",
+      "metaUrl": "games/baitline/meta.226dc684.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/ab02bedd614d",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 3230188,
+        "blake3": "a14bd9f5a817451e386958d54eb88df4b23f5c45114cb196a8587dc025dca783",
+        "fileCount": 18,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261228
+    },
+    {
+      "id": "galgod-band",
+      "title": "想成为Galgame领域大神！！！",
+      "tags": [
+        "国产",
+        "同人",
+        "校园",
+        "恋爱",
+        "搞笑"
+      ],
+      "cover": "games/galgod-band/cover.380f7489.webp",
+      "metaUrl": "games/galgod-band/meta.c261af1f.json",
+      "latestVersion": "1.1.4",
+      "packageUrl": "https://pan.quark.cn/s/180d61d145a7",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 4453779,
+        "blake3": "d92ba59dce1ad5f44dda68958d7f6bd47b1d04373c059c115963fdc0131a800a",
+        "fileCount": 157,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261228
+    },
+    {
+      "id": "nikoyuri",
+      "title": "男娘恋爱物语",
+      "tags": [
+        "国产",
+        "同人",
+        "校园",
+        "恋爱"
+      ],
+      "cover": "games/nikoyuri/cover.2904c274.webp",
+      "metaUrl": "games/nikoyuri/meta.043dcb1d.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/166b826c9ea0",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 1093518,
+        "blake3": "d4cb43e06f25bd6941013821bd199344bcdf504b2fb46e2d1156bdfb08150309",
+        "fileCount": 75,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261228
+    },
+    {
+      "id": "senren-banka",
+      "title": "千恋＊万花",
+      "tags": [
+        "恋爱",
+        "和风",
+        "ADV"
+      ],
+      "cover": "games/senren-banka/cover.3a827b7a.webp",
+      "metaUrl": "games/senren-banka/meta.f0e4f931.json",
+      "latestVersion": "1.3.8",
+      "packageUrl": "https://pan.quark.cn/s/6181f4b1c5ca",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 13335933,
+        "blake3": "95e5f7e75272de324d3689f54ca564d8d801c03931b695a1fc283e0d59a9b36f",
+        "fileCount": 922,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261228
+    },
+    {
+      "id": "starry-sky",
+      "title": "星空列车与白的旅行",
+      "tags": [
+        "治愈",
+        "旅行",
+        "ADV"
+      ],
+      "cover": "games/starry-sky/cover.a11d4976.webp",
+      "metaUrl": "games/starry-sky/meta.d189f1fe.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/f216f1630995",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 7332970,
+        "blake3": "2bf83c64135f9571bca36f44f6f5d7b7e7e3d0cd58aa2b1fdcd701a5c37771cc",
+        "fileCount": 545,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261228
+    },
+    {
+      "id": "wuxian",
+      "title": "雾线",
+      "tags": [
+        "兽人",
+        "冒险",
+        "恋爱",
+        "中文原创",
+        "多结局"
+      ],
+      "cover": "games/wuxian/cover.f2ff8505.webp",
+      "metaUrl": "games/wuxian/meta.aa50d77a.json",
+      "latestVersion": "2.28.5",
+      "packageUrl": "https://pan.quark.cn/s/262dc9a0847d",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 1871031,
+        "blake3": "4f48ce8c8ecaf35b63dcc390395496889cb8924ef9ebc0cd8c2b960eb359455e",
+        "fileCount": 37,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261228
+    }
+  ]
+}
