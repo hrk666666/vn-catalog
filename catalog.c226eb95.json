@@ -1,0 +1,262 @@
+{
+  "schema": 2,
+  "updated": "2027-01-01",
+  "app": {
+    "package": "com.hrk.vn.band",
+    "versionName": "26.12.30",
+    "versionCode": 261230,
+    "minSupportedVersionCode": 261230,
+    "url": "https://pan.quark.cn/s/5fa0d3a5381e",
+    "publishedAt": "2026-12-30",
+    "notes": "## 目遇 26.12.30 紧急更新（Ocula）\n\n为应对网盘内容风控，游戏包改用新的加密外壳、随机填充与随机文件名，旧版客户端无法识别，本次为**强制更新**。\n\n### 更新内容\n- 游戏包升级为 v3 加密壳：外层仅一个加密条目，作品标题、清单、内部路径与文件哈希均不再以明文暴露给网盘侧；随机填充与随机文件名切断与旧包的大小、文件名和哈希关联。\n- 手机端与手环端版本号同步为 `26.12.30 (261230)`。\n- 游戏库 7 部作品全部换成新包与新分享链接。\n\n### 兼容性说明\n- 新游戏包要求手机端 `26.12.30 (261230)` 及以上；26.12.29 及更早版本无法导入新包，会自动提示更新。\n- 已安装的旧版配旧包仍可继续使用；要玩新包请先更新手机端，手环端建议同步升到 26.12.30。\n- 下载游戏包后**不要解压**，直接回「游戏库」导入会自动解密。\n\n> 为防止 DMCA，游戏包只通过网盘分发、不放开源仓库；不对外提供解压口令。"
+  },
+  "notices": [
+    {
+      "id": "newyear-2027-paper-magician",
+      "title": "新年快乐！《纸上的魔法使》已加入游戏库",
+      "level": "info",
+      "pinned": true,
+      "publishedAt": "2027-01-01",
+      "body": "## 新年快乐\n\n祝大家 2027 年新年快乐。趁着过节，我们专门准备了《纸上的魔法使》，现在已经加入目遇游戏库。\n\n### 本次上新\n- 新增《纸上的魔法使》：79 个分块、5 条结局路线，全部图片、选项与跳转均已逐项校验\n- 游戏库现有 8 部作品，导入与传输方式不变\n- 手机端与手环端仍为 26.12.30，无需额外更新\n\n### 怎么玩\n在手机端「浏览」页打开《纸上的魔法使》，点「打开网盘下载」拿到 .zip 后**不要解压**，回到「游戏库」导入即可自动解密；连接手环后到「传输」页同步。\n\n> 为防止 DMCA，游戏包只通过夸克网盘分发，不放在开源仓库；不对外提供解压口令。",
+      "buttons": [
+        {
+          "label": "浏览新作品",
+          "action": "browse",
+          "style": "primary"
+        },
+        {
+          "label": "我知道了",
+          "action": "dismiss",
+          "style": "text"
+        }
+      ]
+    },
+    {
+      "id": "release-26.12.30",
+      "title": "目遇 26.12.30 紧急更新（游戏包加密升级）",
+      "level": "important",
+      "pinned": true,
+      "publishedAt": "2026-12-30",
+      "body": "## 目遇 26.12.30 紧急更新（Ocula）\n\n为应对网盘内容风控，游戏包改用新的加密外壳、随机填充与随机文件名，旧版客户端无法识别，本次为**强制更新**。\n\n### 更新内容\n- 游戏包升级为 v3 加密壳：外层仅一个加密条目，作品标题、清单、内部路径与文件哈希均不再以明文暴露给网盘侧；随机填充与随机文件名切断与旧包的大小、文件名和哈希关联。\n- 手机端与手环端版本号同步为 `26.12.30 (261230)`。\n- 游戏库 7 部作品全部换成新包与新分享链接。\n\n### 兼容性说明\n- 新游戏包要求手机端 `26.12.30 (261230)` 及以上；26.12.29 及更早版本无法导入新包，会自动提示更新。\n- 已安装的旧版配旧包仍可继续使用；要玩新包请先更新手机端，手环端建议同步升到 26.12.30。\n- 下载游戏包后**不要解压**，直接回「游戏库」导入会自动解密。\n\n> 为防止 DMCA，游戏包只通过网盘分发、不放开源仓库；不对外提供解压口令。",
+      "buttons": [
+        {
+          "label": "立即更新",
+          "action": "update",
+          "style": "primary"
+        },
+        {
+          "label": "浏览游戏库",
+          "action": "browse",
+          "style": "tonal"
+        },
+        {
+          "label": "我知道了",
+          "action": "dismiss",
+          "style": "text"
+        }
+      ]
+    },
+    {
+      "id": "quickstart",
+      "title": "导入与传输指南",
+      "level": "info",
+      "publishedAt": "2026-12-20",
+      "body": "## 三步开始\n\n1. 在 **浏览** 页打开作品详情，点击「打开网盘下载」，确认提示后跳转夸克网盘拿到 `.zip` 游戏包\n2. **不要解压压缩包**，回到 **游戏库** 点击导入，选中刚下载的包，会自动解密并解包\n3. 手机与手环保持连接后进入 **传输** 页，开始同步\n\n### 为什么要走网盘\n\n为防止 DMCA，游戏包只通过夸克网盘分发、不放开源仓库；包内正文加密，不要手动解压。\n\n### 传输是怎么工作的\n\n- 每个文件拆成 `8 KB` 分片单独下发，手环逐片写盘\n- 断开后重连会从断点继续，不会重传已完成的文件\n- 传输期间请让手环保持亮屏、不要切到其他小程序\n\n### 常见问题\n\n- **找不到手环**：确认小米运动健康在后台运行，且手环已连接\n- **安装失败**：手环端 rpk 需与本应用同一签名（`com.hrk.vn.band`）\n- **提示需要更新手机端**：新游戏包要求 26.12.28 及以上，请先到「设置 → 关于 → 检查更新」更新",
+      "buttons": [
+        {
+          "label": "稍后提醒",
+          "action": "snooze",
+          "style": "text"
+        }
+      ]
+    }
+  ],
+  "games": [
+    {
+      "id": "atsundere",
+      "title": "傲娇圣诞颂",
+      "tags": [
+        "圣诞",
+        "傲娇",
+        "喜剧",
+        "英文",
+        "治愈"
+      ],
+      "cover": "games/atsundere/cover.7826603b.webp",
+      "metaUrl": "games/atsundere/meta.cf23dccf.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/893f1c01f393",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 1844565,
+        "blake3": "6a7acc93404bb16a5cad517f29e4fb49f1c187047f3448a95560ccc3e81ce7b9",
+        "fileCount": 39,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261230
+    },
+    {
+      "id": "baitline",
+      "title": "诱饵热线",
+      "tags": [
+        "电话",
+        "幽默",
+        "轻松",
+        "英文",
+        "分支"
+      ],
+      "cover": "games/baitline/cover.2cdc0fad.webp",
+      "metaUrl": "games/baitline/meta.226dc684.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/f868eabb255a",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 3604314,
+        "blake3": "f10016fc5bdd85f40f8176a6cd3320c44a5e27e057c4fabb9424f04af0606b8d",
+        "fileCount": 18,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261230
+    },
+    {
+      "id": "galgod-band",
+      "title": "想成为Galgame领域大神！！！",
+      "tags": [
+        "国产",
+        "同人",
+        "校园",
+        "恋爱",
+        "搞笑"
+      ],
+      "cover": "games/galgod-band/cover.380f7489.webp",
+      "metaUrl": "games/galgod-band/meta.c261af1f.json",
+      "latestVersion": "1.1.4",
+      "packageUrl": "https://pan.quark.cn/s/d527df319d55",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 4664736,
+        "blake3": "945d350c2b1fedf19a55aadf67edfc963de4349ff4659021da926d7f9a94ff68",
+        "fileCount": 157,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261230
+    },
+    {
+      "id": "nikoyuri",
+      "title": "男娘恋爱物语",
+      "tags": [
+        "国产",
+        "同人",
+        "校园",
+        "恋爱"
+      ],
+      "cover": "games/nikoyuri/cover.2904c274.webp",
+      "metaUrl": "games/nikoyuri/meta.043dcb1d.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/852cda9948fc",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 2054293,
+        "blake3": "05747335cf36ffe822fbbcd10ed2e5fe525c99d539f2e489fd99ed872600d9e2",
+        "fileCount": 75,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261230
+    },
+    {
+      "id": "paper-magician",
+      "title": "纸上的魔法使",
+      "tags": [
+        "魔法",
+        "校园",
+        "剧情",
+        "日文"
+      ],
+      "cover": "games/paper-magician/cover.f0488a1f.webp",
+      "metaUrl": "games/paper-magician/meta.c2ccc3db.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/29f44315e417",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 9631233,
+        "blake3": "5527d8beacb3ade2e9395cd185607ecfa549fbf032a5047082ef175799ac402b",
+        "fileCount": 544,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261230
+    },
+    {
+      "id": "senren-banka",
+      "title": "千恋＊万花",
+      "tags": [
+        "恋爱",
+        "和风",
+        "ADV"
+      ],
+      "cover": "games/senren-banka/cover.3a827b7a.webp",
+      "metaUrl": "games/senren-banka/meta.f0e4f931.json",
+      "latestVersion": "1.3.8",
+      "packageUrl": "https://pan.quark.cn/s/3f7a12d08cf5",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 13516805,
+        "blake3": "e4613abcb79f898a620643044d9b65f3b7e27b895bd47aed2ed0dd70546992ba",
+        "fileCount": 922,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261230
+    },
+    {
+      "id": "starry-sky",
+      "title": "星空列车与白的旅行",
+      "tags": [
+        "治愈",
+        "旅行",
+        "ADV"
+      ],
+      "cover": "games/starry-sky/cover.a11d4976.webp",
+      "metaUrl": "games/starry-sky/meta.d189f1fe.json",
+      "latestVersion": "1.0.0",
+      "packageUrl": "https://pan.quark.cn/s/cffc38fee413",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 8235945,
+        "blake3": "6fdf0a6d7b07017aba0ee501f960fd2333d7fc7c51258b94c1bb7752e04cdcc1",
+        "fileCount": 545,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261230
+    },
+    {
+      "id": "wuxian",
+      "title": "雾线",
+      "tags": [
+        "兽人",
+        "冒险",
+        "恋爱",
+        "中文原创",
+        "多结局"
+      ],
+      "cover": "games/wuxian/cover.f2ff8505.webp",
+      "metaUrl": "games/wuxian/meta.aa50d77a.json",
+      "latestVersion": "2.28.5",
+      "packageUrl": "https://pan.quark.cn/s/d3fa7e82e79f",
+      "minEngine": "26.6.1",
+      "package": {
+        "size": 2217719,
+        "blake3": "677c22d29beb2909b1b23390056c0e8e7d823849b8e50cc1cc2fc1be2b1f780f",
+        "fileCount": 37,
+        "encryption": "aes-256-zip-ae2",
+        "keyId": "k01"
+      },
+      "minClientVersionCode": 261230
+    }
+  ]
+}

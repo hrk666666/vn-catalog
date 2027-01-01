@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "id": "paper-magician",
+  "title": "纸上的魔法使",
+  "subtitle": "紙の上の魔法使い",
+  "developer": "",
+  "year": null,
+  "tags": [
+    "魔法",
+    "校园",
+    "剧情",
+    "日文"
+  ],
+  "description": "手环移植版，39,159 页剧本、79 个分块，包含选项分支、存读档、立绘与 CG 显示。已转换为目遇 vn-1.1 格式，图片、选项与结局跳转逐项校验通过。",
+  "characters": [],
+  "engine": "vn-1.1",
+  "minEngine": "26.6.1",
+  "version": "1.0.0",
+  "versionCode": 1,
+  "stats": {
+    "scenarios": 79,
+    "files": 544,
+    "sizeBytes": 13483934
+  },
+  "license": "非官方移植，仅供学习交流；作品版权归原作者所有",
+  "source": "hezdaaa/zhishang-mofashi-miband（非官方手环移植）",
+  "coverSource": "移植仓库 title_bg.jpg（裁切与模糊铺底）",
+  "updated": "2027-01-01"
+}
