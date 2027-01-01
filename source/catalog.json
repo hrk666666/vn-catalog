@@ -3,19 +3,44 @@
   "updated": "2027-01-01",
   "app": {
     "package": "com.hrk.vn.band",
-    "versionName": "26.12.30",
-    "versionCode": 261230,
-    "minSupportedVersionCode": 261230,
-    "url": "https://pan.quark.cn/s/5fa0d3a5381e",
-    "publishedAt": "2026-12-30",
-    "notes": "## 目遇 26.12.30 紧急更新（Ocula）\n\n为应对网盘内容风控，游戏包改用新的加密外壳、随机填充与随机文件名，旧版客户端无法识别，本次为**强制更新**。\n\n### 更新内容\n- 游戏包升级为 v3 加密壳：外层仅一个加密条目，作品标题、清单、内部路径与文件哈希均不再以明文暴露给网盘侧；随机填充与随机文件名切断与旧包的大小、文件名和哈希关联。\n- 手机端与手环端版本号同步为 `26.12.30 (261230)`。\n- 游戏库 7 部作品全部换成新包与新分享链接。\n\n### 兼容性说明\n- 新游戏包要求手机端 `26.12.30 (261230)` 及以上；26.12.29 及更早版本无法导入新包，会自动提示更新。\n- 已安装的旧版配旧包仍可继续使用；要玩新包请先更新手机端，手环端建议同步升到 26.12.30。\n- 下载游戏包后**不要解压**，直接回「游戏库」导入会自动解密。\n\n> 为防止 DMCA，游戏包只通过网盘分发、不放开源仓库；不对外提供解压口令。"
+    "versionName": "26.12.31",
+    "versionCode": 261231,
+    "minSupportedVersionCode": 261231,
+    "url": "https://pan.quark.cn/s/88fd28a506c1",
+    "publishedAt": "2027-01-01",
+    "notes": "## 目遇 26.12.31 紧急更新（修复游戏包导入）\n\n有朋友反馈下载游戏包后提示「缺少文件」「格式错误」、导不进去。原因是手机端缺少对新加密包的解析支持，本次已修复。\n\n### 更新内容\n- 修复新版游戏包导入失败（提示缺少 manifest.json / 无法解密）的问题\n- 手机端升到 `26.12.31 (261231)`，本次为强制更新\n\n### 说明\n- 手环端仍是 `26.12.30`，无需更新，已安装的手环包照常使用\n- 已经下载的游戏包不用重新下载，更新手机端后直接导入即可\n- 下载后**不要解压**，回「游戏库」点导入会自动解好\n\n> 为防止 DMCA，游戏包只通过夸克网盘分发，不放在开源仓库；不对外提供解压口令。"
   },
   "notices": [
+    {
+      "id": "release-26.12.31",
+      "title": "目遇 26.12.31 紧急更新（修复游戏包导入失败）",
+      "level": "important",
+      "pinned": true,
+      "publishedAt": "2027-01-01",
+      "body": "## 目遇 26.12.31 紧急更新（修复游戏包导入）\n\n有朋友反馈下载游戏包后提示「缺少文件」「格式错误」、导不进去。原因是手机端缺少对新加密包的解析支持，本次已修复。\n\n### 更新内容\n- 修复新版游戏包导入失败（提示缺少 manifest.json / 无法解密）的问题\n- 手机端升到 `26.12.31 (261231)`，本次为强制更新\n\n### 说明\n- 手环端仍是 `26.12.30`，无需更新，已安装的手环包照常使用\n- 已经下载的游戏包不用重新下载，更新手机端后直接导入即可\n- 下载后**不要解压**，回「游戏库」点导入会自动解好\n\n> 为防止 DMCA，游戏包只通过夸克网盘分发，不放在开源仓库；不对外提供解压口令。",
+      "buttons": [
+        {
+          "label": "立即更新",
+          "action": "update",
+          "style": "primary"
+        },
+        {
+          "label": "浏览游戏库",
+          "action": "browse",
+          "style": "tonal"
+        },
+        {
+          "label": "我知道了",
+          "action": "dismiss",
+          "style": "text"
+        }
+      ]
+    },
     {
       "id": "newyear-2027-paper-magician",
       "title": "新年快乐！《纸上的魔法使》已加入游戏库",
       "level": "info",
-      "pinned": true,
+      "pinned": false,
       "publishedAt": "2027-01-01",
       "body": "## 新年快乐\n\n祝大家 2027 年新年快乐。趁着过节，我们专门准备了《纸上的魔法使》，现在已经加入目遇游戏库。\n\n### 本次上新\n- 新增《纸上的魔法使》：79 个分块、5 条结局路线，全部图片、选项与跳转均已逐项校验\n- 游戏库现有 8 部作品，导入与传输方式不变\n- 手机端与手环端仍为 26.12.30，无需额外更新\n\n### 怎么玩\n在手机端「浏览」页打开《纸上的魔法使》，点「打开网盘下载」拿到 .zip 后**不要解压**，回到「游戏库」导入即可自动解密；连接手环后到「传输」页同步。\n\n> 为防止 DMCA，游戏包只通过夸克网盘分发，不放在开源仓库；不对外提供解压口令。",
       "buttons": [
@@ -35,7 +60,7 @@
       "id": "release-26.12.30",
       "title": "目遇 26.12.30 紧急更新（游戏包加密升级）",
       "level": "important",
-      "pinned": true,
+      "pinned": false,
       "publishedAt": "2026-12-30",
       "body": "## 目遇 26.12.30 紧急更新（Ocula）\n\n为应对网盘内容风控，游戏包改用新的加密外壳、随机填充与随机文件名，旧版客户端无法识别，本次为**强制更新**。\n\n### 更新内容\n- 游戏包升级为 v3 加密壳：外层仅一个加密条目，作品标题、清单、内部路径与文件哈希均不再以明文暴露给网盘侧；随机填充与随机文件名切断与旧包的大小、文件名和哈希关联。\n- 手机端与手环端版本号同步为 `26.12.30 (261230)`。\n- 游戏库 7 部作品全部换成新包与新分享链接。\n\n### 兼容性说明\n- 新游戏包要求手机端 `26.12.30 (261230)` 及以上；26.12.29 及更早版本无法导入新包，会自动提示更新。\n- 已安装的旧版配旧包仍可继续使用；要玩新包请先更新手机端，手环端建议同步升到 26.12.30。\n- 下载游戏包后**不要解压**，直接回「游戏库」导入会自动解密。\n\n> 为防止 DMCA，游戏包只通过网盘分发、不放开源仓库；不对外提供解压口令。",
       "buttons": [
@@ -94,7 +119,7 @@
         "encryption": "aes-256-zip-ae2",
         "keyId": "k01"
       },
-      "minClientVersionCode": 261230
+      "minClientVersionCode": 261231
     },
     {
       "id": "baitline",
@@ -118,7 +143,7 @@
         "encryption": "aes-256-zip-ae2",
         "keyId": "k01"
       },
-      "minClientVersionCode": 261230
+      "minClientVersionCode": 261231
     },
     {
       "id": "galgod-band",
@@ -142,7 +167,7 @@
         "encryption": "aes-256-zip-ae2",
         "keyId": "k01"
       },
-      "minClientVersionCode": 261230
+      "minClientVersionCode": 261231
     },
     {
       "id": "nikoyuri",
@@ -165,7 +190,7 @@
         "encryption": "aes-256-zip-ae2",
         "keyId": "k01"
       },
-      "minClientVersionCode": 261230
+      "minClientVersionCode": 261231
     },
     {
       "id": "paper-magician",
@@ -188,7 +213,7 @@
         "encryption": "aes-256-zip-ae2",
         "keyId": "k01"
       },
-      "minClientVersionCode": 261230
+      "minClientVersionCode": 261231
     },
     {
       "id": "senren-banka",
@@ -210,7 +235,7 @@
         "encryption": "aes-256-zip-ae2",
         "keyId": "k01"
       },
-      "minClientVersionCode": 261230
+      "minClientVersionCode": 261231
     },
     {
       "id": "starry-sky",
@@ -232,7 +257,7 @@
         "encryption": "aes-256-zip-ae2",
         "keyId": "k01"
       },
-      "minClientVersionCode": 261230
+      "minClientVersionCode": 261231
     },
     {
       "id": "wuxian",
@@ -256,7 +281,7 @@
         "encryption": "aes-256-zip-ae2",
         "keyId": "k01"
       },
-      "minClientVersionCode": 261230
+      "minClientVersionCode": 261231
     }
   ]
 }
